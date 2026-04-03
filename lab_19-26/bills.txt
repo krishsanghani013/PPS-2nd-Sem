@@ -1,0 +1,2 @@
+5001|1001|Doctor Consultation|500.00|Pending
+5002|1001|General Room Charges|1200.00|Pending
