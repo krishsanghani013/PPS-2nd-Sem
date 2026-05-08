@@ -1,3 +1,0 @@
-201|Dr. Meera Sharma|General Medicine|Mon-Sat 09:00-13:00|500
-202|Dr. Aarav Singh|Cardiology|Mon-Fri 14:00-18:00|900
-203|Dr. Riya Kapoor|Dermatology|Tue-Sun 10:00-15:00|650
